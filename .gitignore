@@ -1,0 +1,12 @@
+node_modules/
+package-lock.json
+dist/
+dist-ssr/
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+*.log
+*.local
+*.sw?
